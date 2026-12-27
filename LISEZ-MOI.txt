@@ -1,0 +1,13 @@
+TRADING CARDS COLLECTOR — INSTALLATION
+
+Contenu : 120 fiches issues du catalogue HTML source, avec les textes, liens et références conservés. Les images restent hébergées par leurs sites d'origine.
+
+INSTALLATION ANDROID :
+1. Publier tout le contenu de ce dossier sur un hébergement HTTPS (par exemple GitHub Pages ou un hébergement web). Ne pas déplacer séparément les fichiers.
+2. Ouvrir l'adresse HTTPS dans Chrome sur le téléphone.
+3. Menu ⋮ > Installer l'application (ou Ajouter à l'écran d'accueil).
+4. Ouvrir l'application et appuyer sur « Enregistrer les images sur le téléphone » avec une connexion Wi-Fi.
+
+IMPORTANT : l'application et les fiches sont stockées localement après installation. Les images sont téléchargées depuis des serveurs tiers ; certaines peuvent refuser le téléchargement ou être bloquées. Dans ce cas elles ne seront pas disponibles hors connexion. L'espace disponible et les règles de cache du navigateur s'appliquent.
+
+Les favoris sont conservés dans le stockage local du navigateur/appareil. Garder une copie de sauvegarde de ce dossier.

@@ -1,0 +1,20 @@
+{
+  "name": "Trading Cards Collector",
+  "short_name": "Trading Cards",
+  "description": "Catalogue hors ligne de 120 séries de trading cards cinéma et TV, 1980–2009.",
+  "lang": "fr-FR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1421",
+  "theme_color": "#14263d",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
