@@ -1,4 +1,4 @@
-const CACHE='trading-cards-collector-v1';
+const CACHE='trading-cards-collector-v2';
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(['./','./index.html','./manifest.webmanifest','./icon.svg']);self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k!==CACHE)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{const r=e.request;if(r.method!=='GET')return;const u=new URL(r.url);if(r.mode==='navigate'){e.respondWith((async()=>{try{const x=await fetch(r);const c=await caches.open(CACHE);c.put('./index.html',x.clone());return x}catch(_){return (await caches.match('./index.html'))||Response.error()}})());return}
